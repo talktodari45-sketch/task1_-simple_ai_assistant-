@@ -1,0 +1,46 @@
+You: hi
+AI: Error: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+You: hi
+AI: Hello! 👋 How can I help you today?
+
+You: jolly ah
+AI: Hey there! 👋 “Jolly ah” – sounds like you’re in a good mood or maybe just saying hello. How can I help you today? If you’re looking for a joke, a quick fact, or something else, just let me know!
+
+You: what about rohitsharma
+AI: **Rohit Sharma** – a quick‑fire, highly decorated Indian cricketer
+
+| Category | Details |
+|----------|---------|
+| **Full name** | Rohit Gurunath Sharma |
+| **Born** | 30 April 1987 (36 yrs) in Nagpur, Maharashtra |
+| **Batting style** | Right‑handed opening batsman |
+| **Role** | Batsman (often opens in ODIs/T20Is) – occasional part‑time off‑spin bowler |
+| **International debut** | Test: 10 May 2013 vs. Sri Lanka (Nagpur) – 0/0; ODI: 18 Oct 2007 vs. Sri Lanka – 1/0 |
+| **Teams** | India (Tests, ODIs, T20Is); Mumbai Indians (IPL) – captain (2018‑present) |
+| **Notable records** | • **Most double‑hundreds in ODIs** – 8 (incl. 264* vs. Australia, 210* vs. New Zealand, 208* vs. Sri Lanka) <br>• **First cricketer to score 4 ODI centuries in a single series** (vs. West Indies, 2013) <br>• **Fastest to 10,000 ODI runs** (2016) <br>• **Most runs in a single IPL season** – 1,376 (2018) <br>• **Only player with 3 consecutive T20I centuries** (2021) |
+| **Career stats (as of 2024)** | • Tests: 61 matches, 4,000+ runs, 3.5 avg, 8 fifties <br>• ODIs: 190 matches, 8,800+ runs, 44.5 avg, 12 centuries <br>• T20Is: 140+ matches, 4,500+ runs, 35 avg, 3 centuries |
+| **Recent form** | • 2023‑24 season: Consistent 50‑plus scores in ODIs against Australia & England <br>• IPL 2024: 1,200+ runs, 12 wickets (part‑time spin), 2.5 avg, 3 centuries |
+| **Playing style** | • Powerful stroke‑making in the middle and lower order, especially on the off‑side <br>• Known for his “big‑hit” technique: pulls, cuts, and pulls off the back foot <br>• Excellent fielding – 5‑star in most formats |
+| **Leadership** | • Led Mumbai Indians to 5 IPL titles (2013, 2015, 2017, 2019, 2020) <br>• Captained India in a few ODIs/T20Is; known for calm, tactical acumen |
+| **Off the field** | • Ambassador for cricketing initiatives, e.g., “Rohit Sharma Foundation” for youth cricket in Maharashtra <br>• Popular in India’s social media circles; active on Instagram & Twitter |
+
+### Quick highlights
+
+- **ODI double‑hundreds** – He holds the record for the most 200+ scores in ODIs (8). His 264* vs. Australia (2013) remains the highest individual ODI score by an Indian.
+- **IPL record** – In 2018, he scored 1,376 runs in a single season, the highest in IPL history.
+- **World Cup contributions** – Key innings in 2011, 2015, and 2019 World Cups, especially the 149* vs. New Zealand in 2015.
+- **T20I milestones** – Only player to score three consecutive T20I centuries (2021), with 110* vs. Bangladesh, 110* vs. Sri Lanka, 110* vs. Pakistan.
+
+---
+
+**What would you like to know next?**  
+- Career timeline with key milestones  
+- In‑depth analysis of his batting technique  
+- Recent match performance details (2024)  
+- Comparison with other Indian opening batsmen  
+- Anything else?
+
+You: no
+AI: I’m not sure what you’re referring to. Could you let me know a bit more about what you mean by “no”?
+

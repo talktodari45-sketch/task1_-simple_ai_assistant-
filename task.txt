@@ -1,0 +1,6 @@
+Build a Python program that:
+
+Takes a user's question.
+Sends it to an AI model.
+Prints the answer.
+Saves the conversation to a text file.
